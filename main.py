@@ -6,3 +6,6 @@ def register():
 
 def logout():
     pass
+
+def models(self,request):
+    pass
